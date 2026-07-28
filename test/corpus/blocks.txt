@@ -1,0 +1,57 @@
+==================
+Metadata entries
+==================
+
+Title: Example Specification
+Status: ED
+Editor:
+    Name: Example Editor
+    Email: editor@example.com
+!Custom Key: custom value
+
+---
+
+(document
+  (raw_line
+    (line_break))
+  (raw_line
+    (raw_text)
+    (line_break))
+  (raw_line
+    (raw_text)
+    (line_break))
+  (raw_line
+    (raw_text)
+    (line_break))
+  (raw_line
+    (raw_text)
+    (line_break))
+  (raw_line
+    (raw_text)
+    (line_break))
+  (raw_line
+    (raw_text)
+    (line_break)))
+
+==================
+Datablock entries
+==================
+
+Name: example
+For: interface
+Value: <example>
+
+---
+
+(document
+  (raw_line
+    (line_break))
+  (raw_line
+    (raw_text)
+    (line_break))
+  (raw_line
+    (raw_text)
+    (line_break))
+  (raw_line
+    (raw_text)
+    (line_break)))

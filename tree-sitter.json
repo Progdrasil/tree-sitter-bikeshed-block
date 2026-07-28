@@ -1,0 +1,28 @@
+{
+  "grammars": [
+    {
+      "name": "bikeshed_block",
+      "camelcase": "BikeshedBlock",
+      "scope": "source.bikeshed.block",
+      "path": ".",
+      "file-types": [],
+      "highlights": [
+        "../languages/bikeshed-block/highlights.scm"
+      ]
+    }
+  ],
+  "metadata": {
+    "version": "0.1.0",
+    "license": "MIT",
+    "description": "Tree-sitter grammar for Bikeshed metadata and datablocks",
+    "authors": [
+      {
+        "name": "Rene Leveille",
+        "email": "reneb.leveille@gmail.com"
+      }
+    ],
+    "links": {
+      "repository": "https://github.com/rene-leveille_1pw/zed-bikeshed"
+    }
+  }
+}

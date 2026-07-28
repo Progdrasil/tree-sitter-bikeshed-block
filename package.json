@@ -1,0 +1,22 @@
+{
+  "name": "tree-sitter-bikeshed-block",
+  "version": "0.1.0",
+  "description": "Tree-sitter grammar for Bikeshed metadata and datablocks",
+  "license": "MIT",
+  "main": "bindings/node",
+  "keywords": [
+    "incremental",
+    "parsing",
+    "tree-sitter",
+    "bikeshed"
+  ],
+  "tree-sitter": [
+    {
+      "scope": "source.bikeshed.block",
+      "file-types": []
+    }
+  ],
+  "devDependencies": {
+    "tree-sitter-cli": "^0.25.3"
+  }
+}
